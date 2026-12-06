@@ -47,21 +47,12 @@ Total: **47,280** lines of code across **127** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-06 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-06 | 1 | 0 | 0 | 0 | 0 | 26 |
-| last180d | 2026-06-08 | 1 | 0 | 0 | 0 | 0 | 45 |
-| 360d | 2025-12-10 | 1 | 0 | 0 | 0 | 0 | 264 |
-| last720d | 2024-12-15 | 1 | 0 | 0 | 0 | 0 | 280 |
-
-## Distribution status
-
-Reported by **10** distros on [repology.org](https://repology.org/project/ekphos). **4** are ✅ on the latest upstream release, **4** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `0.60.20` | ✅ latest |
-| Alpine edge | `0.25.10` | ⚠️ outdated |
+| 30d | 2026-11-06 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-07 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 0 | 0 | 0 | 0 | 26 |
+| last180d | 2026-06-09 | 1 | 0 | 0 | 0 | 0 | 45 |
+| 360d | 2025-12-11 | 1 | 0 | 0 | 0 | 0 | 264 |
+| last720d | 2024-12-16 | 1 | 0 | 0 | 0 | 0 | 280 |
 
 ## Improve this data
 
@@ -72,4 +63,4 @@ Install metadata for ekphos lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T05:06:00Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T04:44:34Z._
