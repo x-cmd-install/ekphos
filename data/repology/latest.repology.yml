@@ -1,3 +1,13 @@
+- repo: slackbuilds
+  srcname: misc/ekphos
+  visiblename: misc/ekphos
+  version: 0.15.0
+  origversion: null
+  status: outdated
+  maintainers:
+    - thnkman@proton.me
+  categories:
+    - misc
 - repo: alpine_edge
   subrepo: testing
   srcname: ekphos
@@ -48,7 +58,7 @@
   visiblename: ekphos
   version: 0.60.20
   origversion: 0.60.20-alt1
-  status: newest
+  status: outdated
   summary: Markdown research tool inspired by Obsidian
   maintainers:
     - amakeenk@altlinux.org
@@ -60,9 +70,9 @@
   srcname: ekphos
   binname: ekphos
   visiblename: ekphos
-  version: 0.60.20
-  origversion: 0.60.20-1
-  status: newest
+  version: 0.60.30
+  origversion: 0.60.30-1
+  status: outdated
   summary: A lightweight, fast, terminal-based markdown research tool inspired by Obsidian
   maintainers:
     - dominiquini@aur
@@ -86,7 +96,7 @@
   visiblename: deskutils/ekphos
   version: 0.60.20
   origversion: 0.60.20_1
-  status: newest
+  status: outdated
   summary: Lightweight, fast, terminal-based markdown research tool
   maintainers:
     - nivit@freebsd.org
@@ -95,7 +105,7 @@
 - repo: homebrew
   srcname: ekphos
   visiblename: ekphos
-  version: 0.60.20
+  version: 0.60.40
   origversion: null
   status: newest
   summary: Terminal-based markdown research tool inspired by Obsidian
@@ -106,13 +116,3 @@
   origversion: null
   status: rolling
   summary: Terminal-based markdown research tool inspired by Obsidian
-- repo: slackbuilds
-  srcname: misc/ekphos
-  visiblename: misc/ekphos
-  version: 0.15.0
-  origversion: null
-  status: outdated
-  maintainers:
-    - thnkman@proton.me
-  categories:
-    - misc
