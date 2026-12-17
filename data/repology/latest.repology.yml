@@ -46,9 +46,9 @@
     - ekphos
     - ekphos-debuginfo
   visiblename: ekphos
-  version: 0.60.20
-  origversion: 0.60.20-alt1
-  status: outdated
+  version: 0.70.20
+  origversion: 0.70.20-alt1
+  status: newest
   summary: Markdown research tool inspired by Obsidian
   maintainers:
     - amakeenk@altlinux.org
