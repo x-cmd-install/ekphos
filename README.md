@@ -37,7 +37,7 @@ Total: **47,280** lines of code across **127** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 17 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 1
+- **Stars**: 18 · **Forks**: 0 · **Open issues**: 0 · **Contributors**: 1
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **47,280** lines of code across **127** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-25 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-27 | 1 | 0 | 0 | 0 | 0 | 45 |
-| 360d | 2025-12-29 | 1 | 0 | 0 | 0 | 0 | 163 |
-| last720d | 2025-01-03 | 1 | 0 | 0 | 0 | 0 | 280 |
+| 30d | 2026-11-25 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-26 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-28 | 1 | 0 | 0 | 0 | 0 | 45 |
+| 360d | 2025-12-30 | 1 | 0 | 0 | 0 | 0 | 163 |
+| last720d | 2025-01-04 | 1 | 0 | 0 | 0 | 0 | 280 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for ekphos lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T04:00:08Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T03:46:46Z._
