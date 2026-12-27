@@ -84,9 +84,9 @@
   srcname: deskutils/ekphos
   binname: ekphos
   visiblename: deskutils/ekphos
-  version: 0.60.50
-  origversion: 0.60.50_1
-  status: outdated
+  version: 0.70.20
+  origversion: null
+  status: newest
   summary: Lightweight, fast, terminal-based markdown research tool
   maintainers:
     - nivit@freebsd.org
@@ -116,3 +116,27 @@
     - thnkman@proton.me
   categories:
     - misc
+- repo: vaur
+  srcname: ekphos
+  binname: ekphos
+  visiblename: ekphos
+  version: 0.70.20
+  origversion: 0.70.20-1
+  status: newest
+  summary: A lightweight, fast, terminal-based markdown research tool inspired by Obsidian
+  maintainers:
+    - dominiquini@aur
+  licenses:
+    - MIT
+- repo: vaur
+  srcname: ekphos-git
+  binname: ekphos-git
+  visiblename: ekphos-git
+  version: 0.25.10.r0.g5acb1bf
+  origversion: 0.25.10.r0.g5acb1bf-1
+  status: rolling
+  summary: A lightweight, fast, terminal-based markdown research tool inspired by Obsidian
+  maintainers:
+    - anelgarhy@aur
+  licenses:
+    - MIT
